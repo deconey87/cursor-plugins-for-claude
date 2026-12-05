@@ -1,5 +1,5 @@
 {
-  "name": "cursor-plugins",
+  "name": "cursor-plugins-for-claude",
   "owner": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,6 +14,11 @@
       "name": "pstack",
       "source": "./harness/pstack/claude-code",
       "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence."
+    },
+    {
+      "name": "cursor-team-kit",
+      "source": "./cursor-team-kit",
+      "description": "Cursor team workflows for CI, code review, shipping, deslop, control-cli, control-ui, verify-this, and test reliability."
     }
   ]
 }
